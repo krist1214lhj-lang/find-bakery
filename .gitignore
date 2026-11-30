@@ -16,3 +16,11 @@ supabase/.branches/
 supabase/.temp/
 .DS_Store
 .gstack/
+
+.vercel
+
+# 검증 파이프라인 산출물 (커밋하지 않음)
+output/
+
+# Claude Code 로컬 설정(개인 권한·기록, 공개 저장소에 올리지 않음)
+.claude/
